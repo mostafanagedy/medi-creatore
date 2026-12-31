@@ -10,7 +10,7 @@
     "db:migrate:deploy": "prisma migrate deploy",
     "db:seed": "tsx src/seed.ts",
     "db:studio": "prisma studio",
-    "build": "node init && tsc",
+    "build": "tsc",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
